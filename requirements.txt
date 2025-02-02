@@ -1,1 +1,5 @@
 kokoro>=0.3.4
+soundfile
+misaki[zh]
+misaki[ja]
+openai==0.28
