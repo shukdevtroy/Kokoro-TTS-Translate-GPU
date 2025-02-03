@@ -169,6 +169,12 @@ with gr.Blocks() as translator_tab:
     trans_out_tokens = gr.Textbox(interactive=False, show_label=False, info='Tokens used to generate the translated audio')
     translate_btn = gr.Button('Translate & Generate Audio', variant='primary')
 
+BANNER_TEXT = '''
+[***Kokoro*** **is an open-weight TTS model with 82 million parameters.**](https://huggingface.co/hexgrad/Kokoro-82M)
+As of January 31st, 2025, Kokoro was the most-liked [**TTS model**](https://huggingface.co/models?pipeline_tag=text-to-speech&sort=likes) and the most-liked [**TTS space**](https://huggingface.co/spaces?sort=likes&search=tts) on Hugging Face.
+This demo only showcases English, but you can directly use the model to access other languages.
+'''
+
 # Main app with text input field that is accessible globally
 with gr.Blocks() as app:
     with gr.Row():
