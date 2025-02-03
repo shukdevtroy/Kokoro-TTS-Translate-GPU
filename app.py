@@ -5,6 +5,7 @@ import random
 import os
 import torch
 import time
+from kokoro import KPipeline, KModel
 
 # Set up the OpenAI API key (optional)
 openai.api_key = None  # Will be set by the user through the UI
