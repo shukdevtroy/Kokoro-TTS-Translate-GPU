@@ -1,6 +1,6 @@
 import gradio as gr
 import openai
-from kokoro import KPipeline
+from kokoro import KPipeline, KModel
 import random
 import os
 import torch
