@@ -1,5 +1,5 @@
 ---
-title: Kokoro TTS
+title: Kokoro TTS Translate GPU
 emoji: ❤️
 colorFrom: indigo
 colorTo: pink
