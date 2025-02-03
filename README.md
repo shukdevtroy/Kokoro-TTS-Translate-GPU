@@ -1,5 +1,5 @@
 ---
-title: Kokoro TTS Translate V1
+title: Kokoro TTS Translate v1.0
 emoji: ❤️
 colorFrom: indigo
 colorTo: pink
