@@ -13,8 +13,11 @@ openai.api_key = None  # Will be set by the user through the UI
 CUDA_AVAILABLE = torch.cuda.is_available()
 
 # Initialize the models and pipelines (for TTS)
+# Initialize the models and pipelines (for TTS)
 models = {gpu: KModel().to('cuda' if gpu else 'cpu').eval() for gpu in [False] + ([True] if CUDA_AVAILABLE else [])}
-pipelines = {lang_code: KPipeline(lang_code=lang_code, model=False) for lang_code in 'abefhijpz']
+
+# Fixed the iteration and dictionary comprehension for pipelines
+pipelines = {lang_code: KPipeline(lang_code=lang_code, model=False) for lang_code in ['a', 'b', 'e', 'f', 'h', 'i', 'j', 'p', 'z']}
 # Load lexicon for specific languages
 pipelines['a'].g2p.lexicon.golds['kokoro'] = 'kˈOkəɹO'
 pipelines['b'].g2p.lexicon.golds['kokoro'] = 'kˈQkəɹQ'
