@@ -45,9 +45,9 @@ def predict(text, voice='af_heart', speed=1):
     return generate_first(text, voice, speed, use_gpu=False)[0]
 
 def tokenize_first(text, voice='af_heart'):
-    # Split the input text into words and return as a list
-    words = text.split()
-    return ' '.join(words)  # Return the words as a space-separated string
+    # Split the input text into words and return as a list of words (fix applied here)
+    words = text.split()  # This splits the text into words based on spaces
+    return words  # Return a list of words
 
 def generate_all(text, voice='af_heart', speed=1, use_gpu=CUDA_AVAILABLE):
     text = text if CHAR_LIMIT is None else text.strip()[:CHAR_LIMIT]
