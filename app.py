@@ -57,7 +57,7 @@ def translate_to_english(api_key, text, lang_code):
     try:
         prompt = f"Translate the following text from {lang_code} to English: \n\n{text}"
         response = openai.ChatCompletion.create(
-            model="gpt-4",
+            model="gpt-4o",
             messages=[{"role": "system", "content": "You are a helpful assistant that translates text."},
                       {"role": "user", "content": prompt}]
         )
